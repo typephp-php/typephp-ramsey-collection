@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Rcalicdan\RamseyExtension\Extension;
+namespace Typephp\RamseyCollection\Extension;
 
 use TypePHP\Extension\ExtensionInterface;
 

@@ -1,10 +1,10 @@
 {
-    "name": "rcalicdan/ramsey-collection-typephp-extension",
+    "name": "typephp/typephp-ramsey-collection",
     "description": "Make Ramsey Collection enforce Reified generics",
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Rcalicdan\\RamseyExtension\\": "src/"
+            "Typephp\\RamseyCollection\\": "src/"
         }
     },
     "autoload-dev": {
