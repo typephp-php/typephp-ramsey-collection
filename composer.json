@@ -4,7 +4,7 @@
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Typephp\\RamseyCollection\\": "src/"
+            "TypePHP\\RamseyCollection\\": "src/"
         }
     },
     "autoload-dev": {
