@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+use TypePHP\RamseyCollection\Extension\RamseyCollectionExtension;
+
 return [
     /*
     |--------------------------------------------------------------------------
@@ -245,7 +247,7 @@ return [
     | Explicitly list third-party extension classes that provide path overrides.
     */
     'extensions' => [
-        // \Acme\Domain\TypePHPExtension::class,
+        RamseyCollectionExtension::class,
     ],
 
     /*
@@ -313,6 +315,5 @@ return [
         'storage/**',
         'var/**',
         'cache/**',
-        // 'src/Legacy/UnsafeFile.php', // Blacklist a single specific file
     ],
 ];
