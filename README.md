@@ -4,8 +4,6 @@ Enables TypePHP runtime type checking and reified generic enforcement for [ramse
 
 [![Latest Version](https://img.shields.io/packagist/v/rcalicdan/ramsey-collection-typephp-extension.svg?style=flat&color=blue)](https://packagist.org/packages/rcalicdan/ramsey-collection-typephp-extension)
 [![License](https://img.shields.io/packagist/l/rcalicdan/ramsey-collection-typephp-extension.svg?style=flat)](https://github.com/rcalicdan/ramsey-collection-typephp-extension/blob/main/LICENCE.md)
-[![PHP Version](https://img.shields.io/packagist/php-v/rcalicdan/ramsey-collection-typephp-extension.svg?style=flat)](https://php.net/)
-
 ---
 
 ## Overview
